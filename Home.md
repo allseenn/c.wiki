@@ -1,1 +1,1 @@
-Welcome to the c wiki!
+[Git](git)
