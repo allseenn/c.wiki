@@ -1,2 +1,1 @@
-`/etc/xdg/xfce4/xinitrc`<br>
-`setxkbmap -option altwin:ctrl_win`
+`echo "setxkbmap -option altwin:ctrl_win" >> /etc/xdg/xfce4/xinitrc`<br>
