@@ -1,2 +1,2 @@
-[Git](git)
-[Emacs](Emacs)
+* [Git](git)
+* [Emacs](Emacs)
