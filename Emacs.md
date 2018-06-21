@@ -1,0 +1,1 @@
+`setxkbmap -option altwin:ctrl_win`
